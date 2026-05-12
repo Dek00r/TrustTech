@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/TrustTech/static/css/main.e6c13ad2.css",
+    "main.js": "/TrustTech/static/js/main.7b397389.js",
+    "static/js/453.a3af8e25.chunk.js": "/TrustTech/static/js/453.a3af8e25.chunk.js",
+    "static/media/TrustTech.png": "/TrustTech/static/media/TrustTech.acb17369ba009cb66ad1.png",
+    "index.html": "/TrustTech/index.html",
+    "main.e6c13ad2.css.map": "/TrustTech/static/css/main.e6c13ad2.css.map",
+    "main.7b397389.js.map": "/TrustTech/static/js/main.7b397389.js.map",
+    "453.a3af8e25.chunk.js.map": "/TrustTech/static/js/453.a3af8e25.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.7b397389.js"
+  ]
+}
